@@ -21,6 +21,6 @@
 </tr>
 <tr>
 <td>Pic3</td>
-<td></td>
+<td>The third interface is Stop, when player hit the barrier the program will access Stop interface, player have three option to choose, Share, Add to leaderboard and Restart, if player click Share button, it will navigate to Twitter, if player click Add to leaderboard button it will navigate to current website leaderboard, else if player click Restart button, it will set the score to zero and jump to Main Page interface.</td>
 </tr>
 </table>
