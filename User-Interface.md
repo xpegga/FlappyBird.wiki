@@ -13,11 +13,11 @@
 <table>
 <tr>
 <td>Pic1</td>
-<td>When player start the program, the first </td>
+<td>When player start the program, the first interface is Main Menu, player need to press Spacebar or Mouse Left Click to run Gameplay, there is no button to exit the program, player need to manually close the program.</td>
 </tr>
 <tr>
 <td>Pic2</td>
-<td></td>
+<td>The second interface is Gameplay, player can press Spacebar or Mouse Left Click to control bird flap wing, when the player hit the barrier the game will stop, if player pass the barrier, it will add 1 score, there is no button to stop the game.</td>
 </tr>
 <tr>
 <td>Pic3</td>
