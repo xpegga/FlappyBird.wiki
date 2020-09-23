@@ -1,3 +1,5 @@
+Game Name: Flappy Bird
+
 ![](Pictures/IMG-20200922-WA0036.png)
 
 Name: Lim Kian Boon
