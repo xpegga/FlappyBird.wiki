@@ -15,4 +15,4 @@ This is game screen<br/>
 This is game flow<br/>
 <img src="Pictures/img4.jpg" width="600"><br/>
 Pic1 is Main Menu, Pic2 is Gameplay, Pic3 is Stop<br/>
-When player in Main Menu, player need to press Spacebar or Mouse Left Click to run Gameplay, when player in Gameplay Spacebar and Mouse Left Click is control bird flap wing, if player pass the barrier will add 1 score, else if player hit the barrier(include ground) the game will stop, when game is stop, player has three option can choose Share, Add to leaderboard and Restart, when click restart the score will set to zero.
+When player in Main Menu, player need to press Spacebar or Mouse Left Click to run Gameplay, when player in Gameplay Spacebar and Mouse Left Click is control bird flap wing, if player pass the barrier will add 1 score, else if player hit the barrier(include ground) the game will stop, when game is stop, player has three option can choose Share, Add to leaderboard and Restart, when click restart the score will set to zero and jump to Main Menu.
