@@ -14,3 +14,4 @@ This is game screen<br/>
 <br/>
 This is game flow<br/>
 <img src="Pictures/img4.jpg" width="350">
+[[Pictures/img4.jpg]]
