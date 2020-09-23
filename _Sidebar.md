@@ -1,1 +1,6 @@
+[Team and Title Details](https://github.com/xpegga/FlappyBird/wiki/Assets)
+[Overview of the gameplay](https://github.com/xpegga/FlappyBird/wiki/Assets)
+[Game screens and flow](https://github.com/xpegga/FlappyBird/wiki/Assets)
+[User Interface](https://github.com/xpegga/FlappyBird/wiki/Assets)
+[Gameplay](https://github.com/xpegga/FlappyBird/wiki/Gameplay)
 [Assets](https://github.com/xpegga/FlappyBird/wiki/Assets)
