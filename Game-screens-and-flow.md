@@ -1,1 +1,1 @@
-![Flow](Pictures/img4.jpg =601*798)
+![Flow](./Pictures/img4.jpg)
