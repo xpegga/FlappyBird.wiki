@@ -12,15 +12,15 @@
 </table><br/>
 <table>
 <tr>
-<td></td>
+<td>Pic1</td>
+<td>When player start the program, the first </td>
+</tr>
+<tr>
+<td>Pic2</td>
 <td></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
+<td>Pic3</td>
 <td></td>
 </tr>
 </table>
