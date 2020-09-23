@@ -1,1 +1,1 @@
-[[Pictures/img1.png]]
+[[Pictures/img1.png = 150x200]]
