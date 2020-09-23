@@ -1,1 +1,1 @@
-<img src="Pictures/img4.jpg" width="300">
+<img src="Pictures/img4.jpg" width="350">
