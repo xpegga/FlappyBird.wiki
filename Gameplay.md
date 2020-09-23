@@ -1,3 +1,7 @@
+<p>
+<img src="Pictures/flappy.png" width="150">
+</P>
+
 Flappy Bird is an arcade-style game in which the player controls the bird 'Faby'. 
 While Faby keep moving consistently to the right, the player is tasked with navigating the bird through pair of vertically aligned pipes with gaps at random heights.
 Faby the bird ascends only when the player taps the touchscreen, space bar or mouse left click of playing on PC browser. And descends automatically.  
