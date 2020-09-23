@@ -1,5 +1,9 @@
 # **Sound**
-die.wav
+<li>
+<ul>die.wav</ul>
+
+</li>
+
 hit.wav
 point.wav
 swoosh.wav
