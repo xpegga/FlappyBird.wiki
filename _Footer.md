@@ -14,7 +14,7 @@ Age: 30 Years Old
 Race: South Asian
 Nationality: Maldivian
 Gender: Male
-Experienced Gained: Hard to follow the class due to the Maldives and Malaysian time zone's is not the same.
+Experienced Gained: Hard to follow the class due to difference time zone.
 
 ![](Pictures/PhotoGrid_1600845999757.jpg)
 
