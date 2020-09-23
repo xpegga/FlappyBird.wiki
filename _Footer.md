@@ -14,7 +14,7 @@ Age: 30 Years Old
 Race: South Asian
 Nationality: Maldivian
 Gender: Male
-Experienced Gained: Hard to follow the class due to difference time zone.
+Experienced Gained: Hard to follow the class due to different time zone.
 
 ![](Pictures/PhotoGrid_1600845999757.jpg)
 
