@@ -2,11 +2,12 @@ The tittle of the game: Flappy Bird
 
 Team member's short profile:
 
-Name:
+Name: Lim Kian Boon
+Age: 19 Years Old
+Race: Chinese
+Nationality: Malaysian
 
-
-
-
+![](Pictures/IMG-20200922-WA0036.png)
 
 
 
